@@ -1,0 +1,15 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 "Segoe UI", sans-serif;
+}
+body { width: 320px; margin: 0; }
+main { padding: 20px; }
+h1 { margin: 0 0 18px; font-size: 19px; }
+label { display: block; margin-bottom: 5px; font-weight: 600; }
+input, button { box-sizing: border-box; border-radius: 6px; font: inherit; }
+input { width: 100%; padding: 8px; border: 1px solid #888; }
+p { margin: 7px 0 14px; }
+button { padding: 7px 16px; border: 0; background: #1955ac; color: white; cursor: pointer; }
+button:disabled { opacity: .6; }
+#status:empty { display: none; }
+#status { margin-bottom: 0; }

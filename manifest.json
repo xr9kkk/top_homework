@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Папка домашних заданий OMNI",
+  "version": "1.1.0",
+  "description": "Сохраняет файлы домашних заданий OMNI в указанную папку Windows.",
+  "permissions": ["downloads", "storage", "nativeMessaging"],
+  "host_permissions": ["https://omni.top-academy.ru/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://omni.top-academy.ru/*"],
+    "js": ["route.js", "page.js"],
+    "run_at": "document_start"
+  }, {
+    "matches": ["https://omni.top-academy.ru/*"],
+    "js": ["script-links.js"],
+    "world": "MAIN",
+    "run_at": "document_start"
+  }],
+  "action": {
+    "default_title": "Папка домашних заданий OMNI",
+    "default_popup": "popup.html"
+  }
+}

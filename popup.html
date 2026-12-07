@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Папка домашних заданий OMNI</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="settings.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Домашние задания OMNI</h1>
+    <form>
+      <label for="folder">Папка для файлов</label>
+      <input id="folder" name="folder" required autocomplete="off" spellcheck="false"
+             aria-describedby="hint status" placeholder="D:\Учёба\Домашние задания">
+      <p id="hint">Введите полный путь к папке Windows. Если папки ещё нет, она будет создана.</p>
+      <button disabled>Сохранить</button>
+      <p id="status" role="status"></p>
+    </form>
+    <section id="failures" hidden aria-live="polite">
+      <p id="problem"></p>
+      <button id="retry" type="button">Повторить перенос в выбранную папку</button>
+    </section>
+  </main>
+</body>
+</html>
